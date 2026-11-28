@@ -1,7 +1,10 @@
 import { mockRequest } from './mocks/index.js';
+import { predictRealReply } from './p1Bridge.js';
 
 export const API_BASE = import.meta.env.VITE_API_BASE || `http://${location.hostname}:8000`;
 export const USE_MOCKS = import.meta.env.VITE_USE_MOCKS === '1';
+export const P1_REAL =
+  USE_MOCKS && import.meta.env.VITE_P1_REAL === '1';
 
 export class ApiError extends Error {
   constructor(code, message, status) {
@@ -13,7 +16,31 @@ export class ApiError extends Error {
 
 // Unwraps {ok:true,data} / {ok:false,error:{code,message}} from shared/openapi.yaml
 export async function api(method, path, body) {
-  if (USE_MOCKS) return mockRequest(method, path, body);
+  if (P1_REAL && method === 'POST') {
+  const questionMatch = path.match(
+    /^\/sessions\/([^/]+)\/questions$/
+  );
+
+  if (questionMatch) {
+    return predictRealReply(questionMatch[1], body);
+  }
+
+  if (
+    /^\/turns\/[^/]+\/choice$/.test(path) ||
+    path === '/speak' ||
+    path.startsWith('/sign/') ||
+    path.startsWith('/device/') ||
+    path.startsWith('/emergency/')
+  ) {
+    throw new ApiError(
+      'not_connected',
+      'This feature is not connected in P1 test mode.',
+      501
+    );
+  }
+}
+
+if (USE_MOCKS) return mockRequest(method, path, body);
   let res;
   try {
     res = await fetch(`${API_BASE}/api/v1${path}`, {

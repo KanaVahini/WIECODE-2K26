@@ -11,3 +11,10 @@ backend/data/runtime/
 *.db-shm
 template_debug.json
 prediction_debug.txt
+
+# Frontend dependencies and environment
+node_modules/
+frontend/dist/
+.env
+.env.*
+!.env.example
