@@ -1,0 +1,18 @@
+{
+"app.tagline":"Your hands. Their ears.",
+"nav.live":"Live","nav.contexts":"Plan ahead","nav.profile":"My facts","nav.people":"People & voice","nav.history":"History","nav.review":"Review","nav.settings":"Settings","nav.debug":"Debug",
+"live.theySaid":"They said","live.youSay":"You can say","live.waiting":"Listening… speak, or type a question below","live.typeQuestion":"Type a question to test","live.ask":"Ask","live.sos":"Emergency","live.nothingSpoken":"Nothing is spoken until you tap.","live.emergencyOn":"Emergency message sent",
+"card.accept":"Speak this","card.confirm":"Confirm & speak","card.edit":"Edit","card.ignore":"Ignore","card.notRelevant":"Not relevant","card.signMyself":"Sign myself","card.sensitive":"Sensitive · tap to speak","card.explore":"Another option",
+"sign.title":"Your hands","sign.start":"Start camera","sign.stop":"Stop","sign.speak":"Speak","sign.clear":"Clear","sign.hint":"Sign a letter, build a word…",
+"dev.online":"Wearable online","dev.offline":"Wearable offline","dev.camera":"Camera","dev.mic":"Mic",
+"sound.enable":"Enable sound","sound.on":"Sound on",
+"ctx.title":"Plan ahead","ctx.new":"New plan","ctx.active":"Active now","ctx.upcoming":"Upcoming","ctx.past":"Past","ctx.activate":"Activate","ctx.end":"End","ctx.scenario":"Where are you going?","ctx.purpose":"Purpose of visit","ctx.place":"Place","ctx.partner":"Who will you talk to?","ctx.prepared":"One-button message","ctx.generate":"Draft for me","ctx.facts":"Sensitive facts allowed here","ctx.speakPrepared":"Speak my message",
+"profile.title":"My facts","profile.add":"Add a fact","profile.stillTrue":"Still true?","profile.allowedIn":"Allowed in","profile.label":"What","profile.value":"Value",
+"people.title":"People & voice","people.contacts":"Contacts","people.persona":"How I speak","people.addContact":"Add contact",
+"history.title":"History","history.accept":"Accept rate","history.edit":"Edit rate","history.saved":"Signs saved","history.top3":"Top-3 hit",
+"review.title":"What I learned","review.approve":"Approve","review.reject":"Reject","review.empty":"Nothing to review right now.",
+"settings.title":"Settings","settings.device":"Wearable","settings.voice":"Voice","settings.privacy":"Privacy & consent","settings.export":"Export my data","settings.delete":"Delete all my data","settings.espIp":"Wearable IP address",
+"debug.title":"Under the hood",
+"onb.title":"Let's set you up","onb.next":"Next","onb.back":"Back","onb.finish":"Finish",
+"common.save":"Save","common.cancel":"Cancel","common.loading":"Loading…","common.empty":"Nothing here yet.","common.remove":"Remove"
+}

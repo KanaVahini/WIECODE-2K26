@@ -1,0 +1,18 @@
+{
+"app.tagline":"ನಿಮ್ಮ ಕೈಗಳು, ಅವರ ಕಿವಿಗಳು.",
+"nav.live":"ಲೈವ್","nav.contexts":"ಮುಂಗಡ ಸಿದ್ಧತೆ","nav.profile":"ನನ್ನ ಮಾಹಿತಿ","nav.people":"ಜನರು ಮತ್ತು ಧ್ವನಿ","nav.history":"ಇತಿಹಾಸ","nav.review":"ಪರಿಶೀಲನೆ","nav.settings":"ಸೆಟ್ಟಿಂಗ್ಸ್","nav.debug":"ಡೀಬಗ್",
+"live.theySaid":"ಅವರು ಹೇಳಿದರು","live.youSay":"ನೀವು ಹೇಳಬಹುದು","live.waiting":"ಕೇಳುತ್ತಿದೆ… ಮಾತನಾಡಿ, ಅಥವಾ ಕೆಳಗೆ ಪ್ರಶ್ನೆ ಟೈಪ್ ಮಾಡಿ","live.typeQuestion":"ಪರೀಕ್ಷೆಗೆ ಪ್ರಶ್ನೆ ಟೈಪ್ ಮಾಡಿ","live.ask":"ಕೇಳಿ","live.sos":"ತುರ್ತು","live.nothingSpoken":"ನೀವು ಟ್ಯಾಪ್ ಮಾಡುವವರೆಗೆ ಏನೂ ಮಾತನಾಡುವುದಿಲ್ಲ.","live.emergencyOn":"ತುರ್ತು ಸಂದೇಶ ಕಳುಹಿಸಲಾಗಿದೆ",
+"card.accept":"ಇದನ್ನು ಹೇಳಿ","card.confirm":"ದೃಢೀಕರಿಸಿ ಮತ್ತು ಹೇಳಿ","card.edit":"ಬದಲಿಸಿ","card.ignore":"ಬಿಡಿ","card.notRelevant":"ಸಂಬಂಧಿತವಲ್ಲ","card.signMyself":"ನಾನೇ ಸೈನ್ ಮಾಡುತ್ತೇನೆ","card.sensitive":"ಸೂಕ್ಷ್ಮ · ಹೇಳಲು ಟ್ಯಾಪ್ ಮಾಡಿ","card.explore":"ಇನ್ನೊಂದು ಆಯ್ಕೆ",
+"sign.title":"ನಿಮ್ಮ ಕೈಗಳು","sign.start":"ಕ್ಯಾಮೆರಾ ಆರಂಭಿಸಿ","sign.stop":"ನಿಲ್ಲಿಸಿ","sign.speak":"ಹೇಳಿ","sign.clear":"ಅಳಿಸಿ","sign.hint":"ಅಕ್ಷರ ಸೈನ್ ಮಾಡಿ, ಪದ ಕಟ್ಟಿ…",
+"dev.online":"ಸಾಧನ ಆನ್‌ಲೈನ್","dev.offline":"ಸಾಧನ ಆಫ್‌ಲೈನ್","dev.camera":"ಕ್ಯಾಮೆರಾ","dev.mic":"ಮೈಕ್",
+"sound.enable":"ಧ್ವನಿ ಆನ್ ಮಾಡಿ","sound.on":"ಧ್ವನಿ ಆನ್",
+"ctx.title":"ಮುಂಗಡ ಸಿದ್ಧತೆ","ctx.new":"ಹೊಸ ಸಿದ್ಧತೆ","ctx.active":"ಈಗ ಸಕ್ರಿಯ","ctx.upcoming":"ಮುಂಬರುವ","ctx.past":"ಹಿಂದಿನ","ctx.activate":"ಸಕ್ರಿಯಗೊಳಿಸಿ","ctx.end":"ಮುಗಿಸಿ","ctx.scenario":"ನೀವು ಎಲ್ಲಿಗೆ ಹೋಗುತ್ತಿದ್ದೀರಿ?","ctx.purpose":"ಭೇಟಿಯ ಉದ್ದೇಶ","ctx.place":"ಸ್ಥಳ","ctx.partner":"ನೀವು ಯಾರೊಂದಿಗೆ ಮಾತನಾಡುತ್ತೀರಿ?","ctx.prepared":"ಒಂದು-ಬಟನ್ ಸಂದೇಶ","ctx.generate":"ನನಗಾಗಿ ಕರಡು ಮಾಡಿ","ctx.facts":"ಇಲ್ಲಿ ಹೇಳಲು ಅನುಮತಿಸಿದ ಸೂಕ್ಷ್ಮ ಮಾಹಿತಿ","ctx.speakPrepared":"ನನ್ನ ಸಂದೇಶ ಹೇಳಿ",
+"profile.title":"ನನ್ನ ಮಾಹಿತಿ","profile.add":"ಮಾಹಿತಿ ಸೇರಿಸಿ","profile.stillTrue":"ಇನ್ನೂ ಸರಿಯೇ?","profile.allowedIn":"ಇಲ್ಲಿ ಅನುಮತಿ","profile.label":"ಏನು","profile.value":"ಮೌಲ್ಯ",
+"people.title":"ಜನರು ಮತ್ತು ಧ್ವನಿ","people.contacts":"ಸಂಪರ್ಕಗಳು","people.persona":"ನಾನು ಹೇಗೆ ಮಾತನಾಡುತ್ತೇನೆ","people.addContact":"ಸಂಪರ್ಕ ಸೇರಿಸಿ",
+"history.title":"ಇತಿಹಾಸ","history.accept":"ಸ್ವೀಕಾರ ದರ","history.edit":"ಬದಲಾವಣೆ ದರ","history.saved":"ಉಳಿದ ಸೈನ್‌ಗಳು","history.top3":"ಟಾಪ್-3 ಹಿಟ್",
+"review.title":"ನಾನು ಕಲಿತದ್ದು","review.approve":"ಒಪ್ಪಿ","review.reject":"ತಿರಸ್ಕರಿಸಿ","review.empty":"ಈಗ ಪರಿಶೀಲಿಸಲು ಏನೂ ಇಲ್ಲ.",
+"settings.title":"ಸೆಟ್ಟಿಂಗ್ಸ್","settings.device":"ಧರಿಸುವ ಸಾಧನ","settings.voice":"ಧ್ವನಿ","settings.privacy":"ಗೌಪ್ಯತೆ ಮತ್ತು ಒಪ್ಪಿಗೆ","settings.export":"ನನ್ನ ಡೇಟಾ ರಫ್ತು ಮಾಡಿ","settings.delete":"ನನ್ನ ಎಲ್ಲಾ ಡೇಟಾ ಅಳಿಸಿ","settings.espIp":"ಸಾಧನದ IP ವಿಳಾಸ",
+"debug.title":"ಒಳಗಿನ ಕಾರ್ಯ",
+"onb.title":"ಪ್ರಾರಂಭಿಸೋಣ","onb.next":"ಮುಂದೆ","onb.back":"ಹಿಂದೆ","onb.finish":"ಮುಗಿಸಿ",
+"common.save":"ಉಳಿಸಿ","common.cancel":"ರದ್ದುಮಾಡಿ","common.loading":"ಲೋಡ್ ಆಗುತ್ತಿದೆ…","common.empty":"ಇನ್ನೂ ಏನೂ ಇಲ್ಲ.","common.remove":"ತೆಗೆಯಿರಿ"
+}
