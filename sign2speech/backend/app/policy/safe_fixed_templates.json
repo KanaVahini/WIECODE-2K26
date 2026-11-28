@@ -1,0 +1,272 @@
+{
+  "bank|kyc|en": [
+    "Let me check my documents."
+  ],
+  "bank|kyc|kn": [
+    "ನನ್ನ ದಾಖಲೆಗಳನ್ನು ನೋಡುತ್ತೇನೆ."
+  ],
+  "bank|kyc|hi": [
+    "मैं अपने दस्तावेज देख लूँ।"
+  ],
+  "bank|form|en": [
+    "Please explain the form."
+  ],
+  "bank|form|kn": [
+    "ಅರ್ಜಿಯನ್ನು ವಿವರಿಸಿ."
+  ],
+  "bank|form|hi": [
+    "फॉर्म समझाइए।"
+  ],
+  "bank|receipt|en": [
+    "Please give me a receipt."
+  ],
+  "bank|receipt|kn": [
+    "ರಸೀದಿ ಕೊಡಿ."
+  ],
+  "bank|receipt|hi": [
+    "रसीद दीजिए।"
+  ],
+  "bank|clarify|en": [
+    "Please explain the process again."
+  ],
+  "bank|clarify|kn": [
+    "ವಿಧಾನ ಮತ್ತೆ ವಿವರಿಸಿ."
+  ],
+  "bank|clarify|hi": [
+    "प्रक्रिया फिर समझाइए।"
+  ],
+  "hospital_opd|records|en": [
+    "Let me check my reports."
+  ],
+  "hospital_opd|records|kn": [
+    "ನನ್ನ ವರದಿಗಳನ್ನು ನೋಡುತ್ತೇನೆ."
+  ],
+  "hospital_opd|records|hi": [
+    "मैं अपनी रिपोर्ट देख लूँ।"
+  ],
+  "hospital_opd|communication|en": [
+    "I communicate using this device."
+  ],
+  "hospital_opd|communication|kn": [
+    "ನಾನು ಈ ಸಾಧನದ ಮೂಲಕ ಸಂವಹನ ಮಾಡುತ್ತೇನೆ."
+  ],
+  "hospital_opd|communication|hi": [
+    "मैं इस उपकरण से संवाद करता/करती हूँ।"
+  ],
+  "hospital_opd|clarify|en": [
+    "Please explain again."
+  ],
+  "hospital_opd|clarify|kn": [
+    "ದಯವಿಟ್ಟು ಮತ್ತೆ ವಿವರಿಸಿ."
+  ],
+  "hospital_opd|clarify|hi": [
+    "कृपया फिर समझाएँ।"
+  ],
+  "pharmacy|prescription|en": [
+    "Let me check my prescription."
+  ],
+  "pharmacy|prescription|kn": [
+    "ನನ್ನ ಚೀಟಿ ನೋಡುತ್ತೇನೆ."
+  ],
+  "pharmacy|prescription|hi": [
+    "मैं अपनी पर्ची देख लूँ।"
+  ],
+  "pharmacy|price|en": [
+    "Please tell me the total price."
+  ],
+  "pharmacy|price|kn": [
+    "ಒಟ್ಟು ಬೆಲೆ ತಿಳಿಸಿ."
+  ],
+  "pharmacy|price|hi": [
+    "कुल कीमत बताइए।"
+  ],
+  "pharmacy|dosage|en": [
+    "Please explain the prescribed instructions."
+  ],
+  "pharmacy|dosage|kn": [
+    "ವೈದ್ಯರ ಸೂಚನೆ ವಿವರಿಸಿ."
+  ],
+  "pharmacy|dosage|hi": [
+    "कृपया डॉक्टर के निर्देश समझाएँ।"
+  ],
+  "pharmacy|expiry|en": [
+    "Please show the expiry date."
+  ],
+  "pharmacy|expiry|kn": [
+    "ಅವಧಿ ಮುಗಿಯುವ ದಿನಾಂಕ ತೋರಿಸಿ."
+  ],
+  "pharmacy|expiry|hi": [
+    "समाप्ति तिथि दिखाइए।"
+  ],
+  "pharmacy|receipt|en": [
+    "Please give me a bill."
+  ],
+  "pharmacy|receipt|kn": [
+    "ದಯವಿಟ್ಟು ಬಿಲ್ ಕೊಡಿ."
+  ],
+  "pharmacy|receipt|hi": [
+    "कृपया बिल दीजिए।"
+  ],
+  "pharmacy|alternative|en": [
+    "Please check with my doctor first."
+  ],
+  "pharmacy|alternative|kn": [
+    "ಮೊದಲು ವೈದ್ಯರನ್ನು ಕೇಳಿ."
+  ],
+  "pharmacy|alternative|hi": [
+    "पहले मेरे डॉक्टर से पूछिए।"
+  ],
+  "pharmacy|clarify|en": [
+    "Please explain again."
+  ],
+  "pharmacy|clarify|kn": [
+    "ಮತ್ತೆ ವಿವರಿಸಿ."
+  ],
+  "pharmacy|clarify|hi": [
+    "फिर समझाइए।"
+  ],
+  "police|proof|en": [
+    "Let me check what I have."
+  ],
+  "police|proof|kn": [
+    "ನನ್ನ ಬಳಿ ಏನಿದೆ ನೋಡುತ್ತೇನೆ."
+  ],
+  "police|proof|hi": [
+    "मैं देख लूँ कि मेरे पास क्या है।"
+  ],
+  "police|copy|en": [
+    "Please give me a copy."
+  ],
+  "police|copy|kn": [
+    "ಪ್ರತಿ ಕೊಡಿ."
+  ],
+  "police|copy|hi": [
+    "कृपया प्रति दीजिए।"
+  ],
+  "police|communication|en": [
+    "Please let me use my device."
+  ],
+  "police|communication|kn": [
+    "ನನ್ನ ಸಾಧನ ಬಳಸಲು ಬಿಡಿ."
+  ],
+  "police|communication|hi": [
+    "मुझे उपकरण इस्तेमाल करने दीजिए।"
+  ],
+  "police|clarify|en": [
+    "Please repeat slowly."
+  ],
+  "police|clarify|kn": [
+    "ನಿಧಾನವಾಗಿ ಮತ್ತೆ ಹೇಳಿ."
+  ],
+  "police|clarify|hi": [
+    "धीरे फिर कहिए।"
+  ],
+  "shop|price|en": [
+    "Please tell me the final price."
+  ],
+  "shop|price|kn": [
+    "ಕೊನೆಯ ಬೆಲೆ ತಿಳಿಸಿ."
+  ],
+  "shop|price|hi": [
+    "अंतिम कीमत बताइए।"
+  ],
+  "shop|size|en": [
+    "May I check another size?"
+  ],
+  "shop|size|kn": [
+    "ಬೇರೆ ಅಳತೆ ನೋಡಬಹುದೇ?"
+  ],
+  "shop|size|hi": [
+    "दूसरा आकार देख सकता/सकती हूँ?।"
+  ],
+  "shop|receipt|en": [
+    "Please give me a bill."
+  ],
+  "shop|receipt|kn": [
+    "ಬಿಲ್ ಕೊಡಿ."
+  ],
+  "shop|receipt|hi": [
+    "बिल दीजिए।"
+  ],
+  "shop|return|en": [
+    "Please explain the return policy."
+  ],
+  "shop|return|kn": [
+    "ಹಿಂತಿರುಗಿಸುವ ನಿಯಮ ತಿಳಿಸಿ."
+  ],
+  "shop|return|hi": [
+    "वापसी के नियम बताइए।"
+  ],
+  "shop|payment|en": [
+    "What payment methods are available?"
+  ],
+  "shop|payment|kn": [
+    "ಯಾವ ಪಾವತಿ ವಿಧಾನಗಳಿವೆ?"
+  ],
+  "shop|payment|hi": [
+    "कौन से भुगतान विकल्प हैं?।"
+  ],
+  "shop|clarify|en": [
+    "Please give me a moment."
+  ],
+  "shop|clarify|kn": [
+    "ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ."
+  ],
+  "shop|clarify|hi": [
+    "थोड़ा समय दीजिए।"
+  ],
+  "transport|fare|en": [
+    "Please tell me the fare."
+  ],
+  "transport|fare|kn": [
+    "ದರ ತಿಳಿಸಿ."
+  ],
+  "transport|fare|hi": [
+    "किराया बताइए।"
+  ],
+  "transport|time|en": [
+    "Please tell me the departure time."
+  ],
+  "transport|time|kn": [
+    "ಹೊರಡುವ ಸಮಯ ತಿಳಿಸಿ."
+  ],
+  "transport|time|hi": [
+    "प्रस्थान का समय बताइए।"
+  ],
+  "transport|platform|en": [
+    "Please show me the platform."
+  ],
+  "transport|platform|kn": [
+    "ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ತೋರಿಸಿ."
+  ],
+  "transport|platform|hi": [
+    "प्लेटफॉर्म दिखाइए।"
+  ],
+  "transport|change|en": [
+    "Please explain where to change."
+  ],
+  "transport|change|kn": [
+    "ಎಲ್ಲಿ ಬದಲಾಯಿಸಬೇಕು ತಿಳಿಸಿ."
+  ],
+  "transport|change|hi": [
+    "कहाँ बदलना है बताइए।"
+  ],
+  "transport|receipt|en": [
+    "Please give me the receipt."
+  ],
+  "transport|receipt|kn": [
+    "ರಸೀದಿ ಕೊಡಿ."
+  ],
+  "transport|receipt|hi": [
+    "रसीद दीजिए।"
+  ],
+  "transport|clarify|en": [
+    "Please repeat the announcement."
+  ],
+  "transport|clarify|kn": [
+    "ಪ್ರಕಟಣೆ ಮತ್ತೆ ಹೇಳಿ."
+  ],
+  "transport|clarify|hi": [
+    "घोषणा फिर बताइए।"
+  ]
+}

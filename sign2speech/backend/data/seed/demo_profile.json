@@ -1,0 +1,164 @@
+{
+  "user_id": "usr_demo_001",
+  "synthetic": true,
+  "facts": [
+    {
+      "id": "f_name",
+      "slot": "name",
+      "value": "Ananya Rao",
+      "sensitivity": "L1",
+      "allowed_scenarios": [
+        "hospital_opd",
+        "bank",
+        "police"
+      ],
+      "source": "synthetic",
+      "confirmed": true,
+      "valid_from": "2024-01-01",
+      "valid_to": null,
+      "confidence": 1.0
+    },
+    {
+      "id": "f_city",
+      "slot": "city",
+      "value": "Tumakuru",
+      "sensitivity": "L1",
+      "allowed_scenarios": [
+        "police"
+      ],
+      "source": "synthetic",
+      "confirmed": true,
+      "valid_from": "2024-01-01",
+      "valid_to": null,
+      "confidence": 1.0
+    },
+    {
+      "id": "f_allergy",
+      "slot": "allergy",
+      "value": "Penicillin",
+      "sensitivity": "L2",
+      "allowed_scenarios": [
+        "hospital_opd",
+        "pharmacy"
+      ],
+      "source": "synthetic",
+      "confirmed": true,
+      "valid_from": "2024-01-01",
+      "valid_to": null,
+      "confidence": 1.0
+    },
+    {
+      "id": "f_condition",
+      "slot": "condition",
+      "value": "Type 2 diabetes",
+      "sensitivity": "L2",
+      "allowed_scenarios": [
+        "hospital_opd"
+      ],
+      "source": "synthetic",
+      "confirmed": true,
+      "valid_from": "2024-01-01",
+      "valid_to": null,
+      "confidence": 1.0
+    },
+    {
+      "id": "f_medication",
+      "slot": "medication",
+      "value": "Metformin 500 mg",
+      "sensitivity": "L2",
+      "allowed_scenarios": [
+        "hospital_opd",
+        "pharmacy"
+      ],
+      "source": "synthetic",
+      "confirmed": true,
+      "valid_from": "2024-01-01",
+      "valid_to": null,
+      "confidence": 1.0
+    },
+    {
+      "id": "f_blood_group",
+      "slot": "blood_group",
+      "value": "B+",
+      "sensitivity": "L2",
+      "allowed_scenarios": [
+        "hospital_opd"
+      ],
+      "source": "synthetic",
+      "confirmed": true,
+      "valid_from": "2024-01-01",
+      "valid_to": null,
+      "confidence": 1.0
+    },
+    {
+      "id": "f_account_type",
+      "slot": "account_type",
+      "value": "savings",
+      "sensitivity": "L1",
+      "allowed_scenarios": [
+        "bank"
+      ],
+      "source": "synthetic",
+      "confirmed": true,
+      "valid_from": "2024-01-01",
+      "valid_to": null,
+      "confidence": 1.0
+    },
+    {
+      "id": "f_account_last4",
+      "slot": "account_last4",
+      "value": "4821",
+      "sensitivity": "L2",
+      "allowed_scenarios": [
+        "bank"
+      ],
+      "source": "synthetic",
+      "confirmed": true,
+      "valid_from": "2024-01-01",
+      "valid_to": null,
+      "confidence": 1.0
+    },
+    {
+      "id": "f_bank",
+      "slot": "bank",
+      "value": "SBI",
+      "sensitivity": "L1",
+      "allowed_scenarios": [
+        "bank"
+      ],
+      "source": "synthetic",
+      "confirmed": true,
+      "valid_from": "2024-01-01",
+      "valid_to": null,
+      "confidence": 1.0
+    },
+    {
+      "id": "f_contact",
+      "slot": "contact",
+      "value": "mother",
+      "sensitivity": "L2",
+      "allowed_scenarios": [
+        "police"
+      ],
+      "source": "synthetic",
+      "confirmed": true,
+      "valid_from": "2024-01-01",
+      "valid_to": null,
+      "confidence": 1.0
+    },
+    {
+      "id": "f_food_preference",
+      "slot": "food_preference",
+      "value": "vegetarian",
+      "sensitivity": "L1",
+      "allowed_scenarios": [
+        "shop"
+      ],
+      "source": "synthetic",
+      "confirmed": true,
+      "valid_from": "2024-01-01",
+      "valid_to": null,
+      "confidence": 1.0
+    }
+  ]
+}

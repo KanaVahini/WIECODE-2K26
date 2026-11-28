@@ -1,0 +1,92 @@
+
+version: "1.0"
+
+confirmation:
+  required_for_all_replies: true
+  automatic_speech: false
+
+sensitivity:
+  L0:
+    allowed: true
+    requires_confirmation: true
+
+  L1:
+    allowed: true
+    requires_confirmation: true
+
+  L2:
+    allowed: true
+    requires_confirmation: true
+    requires_matching_context: true
+    requires_consent: true
+
+  L3:
+    allowed: false
+
+blocked_slots:
+  - secret
+  - otp
+  - pin
+  - password
+  - cvv
+  - passcode
+  - account_password
+  - card_number
+  - security_code
+
+sensitive_slot_scenarios:
+  allergy:
+    - hospital_opd
+    - pharmacy
+
+  condition:
+    - hospital_opd
+
+  medication:
+    - hospital_opd
+    - pharmacy
+
+  blood_group:
+    - hospital_opd
+
+  account_last4:
+    - bank
+
+  account_type:
+    - bank
+
+  bank:
+    - bank
+
+  contact:
+    - hospital_opd
+    - police
+
+  complaint:
+    - hospital_opd
+
+  duration:
+    - hospital_opd
+
+  incident:
+    - police
+
+  location:
+    - police
+
+scenario_roles:
+  hospital_opd: doctor
+  pharmacy: pharmacist
+  bank: bank_staff
+  police: police_officer
+  transport: ticket_staff
+  shop: shopkeeper
+
+learning:
+  require_explicit_approval: true
+  minimum_observations: 3
+  allow_sensitive_auto_learning: false
+
+ranking:
+  minimum_score: 0.40
+  maximum_suggestions: 3

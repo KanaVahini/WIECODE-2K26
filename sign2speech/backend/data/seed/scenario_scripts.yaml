@@ -1,0 +1,92 @@
+{
+  "hospital_opd": {
+    "partner_role": "doctor",
+    "open_slots": [
+      "complaint",
+      "duration",
+      "allergy",
+      "condition",
+      "medication",
+      "blood_group",
+      "name",
+      "records",
+      "communication",
+      "clarify"
+    ]
+  },
+  "pharmacy": {
+    "partner_role": "pharmacist",
+    "open_slots": [
+      "purpose",
+      "allergy",
+      "medication",
+      "prescription",
+      "price",
+      "dosage",
+      "expiry",
+      "receipt",
+      "alternative",
+      "clarify"
+    ]
+  },
+  "bank": {
+    "partner_role": "bank_staff",
+    "open_slots": [
+      "purpose",
+      "name",
+      "account_type",
+      "account_last4",
+      "bank",
+      "kyc",
+      "form",
+      "secret",
+      "receipt",
+      "clarify"
+    ]
+  },
+  "police": {
+    "partner_role": "police_officer",
+    "open_slots": [
+      "purpose",
+      "name",
+      "city",
+      "incident",
+      "location",
+      "contact",
+      "proof",
+      "copy",
+      "communication",
+      "clarify"
+    ]
+  },
+  "transport": {
+    "partner_role": "ticket_staff",
+    "open_slots": [
+      "destination",
+      "quantity",
+      "seat",
+      "purpose",
+      "fare",
+      "time",
+      "platform",
+      "change",
+      "receipt",
+      "clarify"
+    ]
+  },
+  "shop": {
+    "partner_role": "shopkeeper",
+    "open_slots": [
+      "product",
+      "quantity",
+      "food_preference",
+      "purpose",
+      "price",
+      "size",
+      "receipt",
+      "return",
+      "payment",
+      "clarify"
+    ]
+  }
+}

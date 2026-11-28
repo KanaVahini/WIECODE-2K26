@@ -1,0 +1,25 @@
+{
+  "user_id": "usr_demo_001",
+  "source": "synthetic",
+  "preferred_languages": [
+    "en",
+    "kn",
+    "hi"
+  ],
+  "style": "short and polite",
+  "style_exemplars": [
+    {
+      "text": "Please explain again.",
+      "language": "en"
+    },
+    {
+      "text": "ದಯವಿಟ್ಟು ಮತ್ತೆ ವಿವರಿಸಿ.",
+      "language": "kn"
+    },
+    {
+      "text": "कृपया फिर समझाएँ।",
+      "language": "hi"
+    }
+  ],
+  "times_accepted": 0
+}

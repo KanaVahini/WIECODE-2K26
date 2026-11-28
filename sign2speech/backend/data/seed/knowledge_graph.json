@@ -1,0 +1,413 @@
+{
+  "nodes": [
+    {
+      "id": "usr_demo_001",
+      "type": "User",
+      "label": "Demo user"
+    },
+    {
+      "id": "node_name",
+      "type": "name",
+      "label": "Ananya Rao",
+      "sensitivity": "L1",
+      "allowed_scenarios": [
+        "hospital_opd",
+        "bank",
+        "police"
+      ],
+      "valid_from": "2024-01-01",
+      "valid_to": null,
+      "source": "synthetic",
+      "confidence": 1.0,
+      "consent_scope": "speak_after_confirm",
+      "last_used": null
+    },
+    {
+      "id": "node_city",
+      "type": "city",
+      "label": "Tumakuru",
+      "sensitivity": "L1",
+      "allowed_scenarios": [
+        "police"
+      ],
+      "valid_from": "2024-01-01",
+      "valid_to": null,
+      "source": "synthetic",
+      "confidence": 1.0,
+      "consent_scope": "speak_after_confirm",
+      "last_used": null
+    },
+    {
+      "id": "node_allergy",
+      "type": "allergy",
+      "label": "Penicillin",
+      "sensitivity": "L2",
+      "allowed_scenarios": [
+        "hospital_opd",
+        "pharmacy"
+      ],
+      "valid_from": "2024-01-01",
+      "valid_to": null,
+      "source": "synthetic",
+      "confidence": 1.0,
+      "consent_scope": "speak_after_confirm",
+      "last_used": null
+    },
+    {
+      "id": "node_condition",
+      "type": "condition",
+      "label": "Type 2 diabetes",
+      "sensitivity": "L2",
+      "allowed_scenarios": [
+        "hospital_opd"
+      ],
+      "valid_from": "2024-01-01",
+      "valid_to": null,
+      "source": "synthetic",
+      "confidence": 1.0,
+      "consent_scope": "speak_after_confirm",
+      "last_used": null
+    },
+    {
+      "id": "node_medication",
+      "type": "medication",
+      "label": "Metformin 500 mg",
+      "sensitivity": "L2",
+      "allowed_scenarios": [
+        "hospital_opd",
+        "pharmacy"
+      ],
+      "valid_from": "2024-01-01",
+      "valid_to": null,
+      "source": "synthetic",
+      "confidence": 1.0,
+      "consent_scope": "speak_after_confirm",
+      "last_used": null
+    },
+    {
+      "id": "node_blood_group",
+      "type": "blood_group",
+      "label": "B+",
+      "sensitivity": "L2",
+      "allowed_scenarios": [
+        "hospital_opd"
+      ],
+      "valid_from": "2024-01-01",
+      "valid_to": null,
+      "source": "synthetic",
+      "confidence": 1.0,
+      "consent_scope": "speak_after_confirm",
+      "last_used": null
+    },
+    {
+      "id": "node_account_type",
+      "type": "account_type",
+      "label": "savings",
+      "sensitivity": "L1",
+      "allowed_scenarios": [
+        "bank"
+      ],
+      "valid_from": "2024-01-01",
+      "valid_to": null,
+      "source": "synthetic",
+      "confidence": 1.0,
+      "consent_scope": "speak_after_confirm",
+      "last_used": null
+    },
+    {
+      "id": "node_account_last4",
+      "type": "account_last4",
+      "label": "4821",
+      "sensitivity": "L2",
+      "allowed_scenarios": [
+        "bank"
+      ],
+      "valid_from": "2024-01-01",
+      "valid_to": null,
+      "source": "synthetic",
+      "confidence": 1.0,
+      "consent_scope": "speak_after_confirm",
+      "last_used": null
+    },
+    {
+      "id": "node_bank",
+      "type": "bank",
+      "label": "SBI",
+      "sensitivity": "L1",
+      "allowed_scenarios": [
+        "bank"
+      ],
+      "valid_from": "2024-01-01",
+      "valid_to": null,
+      "source": "synthetic",
+      "confidence": 1.0,
+      "consent_scope": "speak_after_confirm",
+      "last_used": null
+    },
+    {
+      "id": "node_contact",
+      "type": "contact",
+      "label": "mother",
+      "sensitivity": "L2",
+      "allowed_scenarios": [
+        "police"
+      ],
+      "valid_from": "2024-01-01",
+      "valid_to": null,
+      "source": "synthetic",
+      "confidence": 1.0,
+      "consent_scope": "speak_after_confirm",
+      "last_used": null
+    },
+    {
+      "id": "node_food_preference",
+      "type": "food_preference",
+      "label": "vegetarian",
+      "sensitivity": "L1",
+      "allowed_scenarios": [
+        "shop"
+      ],
+      "valid_from": "2024-01-01",
+      "valid_to": null,
+      "source": "synthetic",
+      "confidence": 1.0,
+      "consent_scope": "speak_after_confirm",
+      "last_used": null
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge_name",
+      "subject": "usr_demo_001",
+      "relation": "HAS_NAME",
+      "object": "node_name",
+      "evidence_ids": [
+        "f_name"
+      ],
+      "sensitivity": "L1",
+      "allowed_scenarios": [
+        "hospital_opd",
+        "bank",
+        "police"
+      ],
+      "valid_from": "2024-01-01",
+      "valid_to": null,
+      "source": "synthetic",
+      "confidence": 1.0,
+      "consent_scope": "speak_after_confirm",
+      "last_used": null
+    },
+    {
+      "id": "edge_city",
+      "subject": "usr_demo_001",
+      "relation": "LIVES_AT",
+      "object": "node_city",
+      "evidence_ids": [
+        "f_city"
+      ],
+      "sensitivity": "L1",
+      "allowed_scenarios": [
+        "police"
+      ],
+      "valid_from": "2024-01-01",
+      "valid_to": null,
+      "source": "synthetic",
+      "confidence": 1.0,
+      "consent_scope": "speak_after_confirm",
+      "last_used": null
+    },
+    {
+      "id": "edge_allergy",
+      "subject": "usr_demo_001",
+      "relation": "ALLERGIC_TO",
+      "object": "node_allergy",
+      "evidence_ids": [
+        "f_allergy"
+      ],
+      "sensitivity": "L2",
+      "allowed_scenarios": [
+        "hospital_opd",
+        "pharmacy"
+      ],
+      "valid_from": "2024-01-01",
+      "valid_to": null,
+      "source": "synthetic",
+      "confidence": 1.0,
+      "consent_scope": "speak_after_confirm",
+      "last_used": null
+    },
+    {
+      "id": "edge_condition",
+      "subject": "usr_demo_001",
+      "relation": "HAS_CONDITION",
+      "object": "node_condition",
+      "evidence_ids": [
+        "f_condition"
+      ],
+      "sensitivity": "L2",
+      "allowed_scenarios": [
+        "hospital_opd"
+      ],
+      "valid_from": "2024-01-01",
+      "valid_to": null,
+      "source": "synthetic",
+      "confidence": 1.0,
+      "consent_scope": "speak_after_confirm",
+      "last_used": null
+    },
+    {
+      "id": "edge_medication",
+      "subject": "usr_demo_001",
+      "relation": "TAKES",
+      "object": "node_medication",
+      "evidence_ids": [
+        "f_medication"
+      ],
+      "sensitivity": "L2",
+      "allowed_scenarios": [
+        "hospital_opd",
+        "pharmacy"
+      ],
+      "valid_from": "2024-01-01",
+      "valid_to": null,
+      "source": "synthetic",
+      "confidence": 1.0,
+      "consent_scope": "speak_after_confirm",
+      "last_used": null
+    },
+    {
+      "id": "edge_blood_group",
+      "subject": "usr_demo_001",
+      "relation": "HAS_BLOOD_GROUP",
+      "object": "node_blood_group",
+      "evidence_ids": [
+        "f_blood_group"
+      ],
+      "sensitivity": "L2",
+      "allowed_scenarios": [
+        "hospital_opd"
+      ],
+      "valid_from": "2024-01-01",
+      "valid_to": null,
+      "source": "synthetic",
+      "confidence": 1.0,
+      "consent_scope": "speak_after_confirm",
+      "last_used": null
+    },
+    {
+      "id": "edge_account_type",
+      "subject": "usr_demo_001",
+      "relation": "HAS_ACCOUNT_TYPE",
+      "object": "node_account_type",
+      "evidence_ids": [
+        "f_account_type"
+      ],
+      "sensitivity": "L1",
+      "allowed_scenarios": [
+        "bank"
+      ],
+      "valid_from": "2024-01-01",
+      "valid_to": null,
+      "source": "synthetic",
+      "confidence": 1.0,
+      "consent_scope": "speak_after_confirm",
+      "last_used": null
+    },
+    {
+      "id": "edge_account_last4",
+      "subject": "usr_demo_001",
+      "relation": "HAS_ACCOUNT_LAST4",
+      "object": "node_account_last4",
+      "evidence_ids": [
+        "f_account_last4"
+      ],
+      "sensitivity": "L2",
+      "allowed_scenarios": [
+        "bank"
+      ],
+      "valid_from": "2024-01-01",
+      "valid_to": null,
+      "source": "synthetic",
+      "confidence": 1.0,
+      "consent_scope": "speak_after_confirm",
+      "last_used": null
+    },
+    {
+      "id": "edge_bank",
+      "subject": "usr_demo_001",
+      "relation": "HOLDS_ACCOUNT_AT",
+      "object": "node_bank",
+      "evidence_ids": [
+        "f_bank"
+      ],
+      "sensitivity": "L1",
+      "allowed_scenarios": [
+        "bank"
+      ],
+      "valid_from": "2024-01-01",
+      "valid_to": null,
+      "source": "synthetic",
+      "confidence": 1.0,
+      "consent_scope": "speak_after_confirm",
+      "last_used": null
+    },
+    {
+      "id": "edge_contact",
+      "subject": "usr_demo_001",
+      "relation": "EMERGENCY_CONTACT",
+      "object": "node_contact",
+      "evidence_ids": [
+        "f_contact"
+      ],
+      "sensitivity": "L2",
+      "allowed_scenarios": [
+        "police"
+      ],
+      "valid_from": "2024-01-01",
+      "valid_to": null,
+      "source": "synthetic",
+      "confidence": 1.0,
+      "consent_scope": "speak_after_confirm",
+      "last_used": null
+    },
+    {
+      "id": "edge_food_preference",
+      "subject": "usr_demo_001",
+      "relation": "PREFERS",
+      "object": "node_food_preference",
+      "evidence_ids": [
+        "f_food_preference"
+      ],
+      "sensitivity": "L1",
+      "allowed_scenarios": [
+        "shop"
+      ],
+      "valid_from": "2024-01-01",
+      "valid_to": null,
+      "source": "synthetic",
+      "confidence": 1.0,
+      "consent_scope": "speak_after_confirm",
+      "last_used": null
+    },
+    {
+      "id": "edge_treatment",
+      "subject": "node_condition",
+      "relation": "TREATED_WITH",
+      "object": "node_medication",
+      "evidence_ids": [
+        "f_condition",
+        "f_medication"
+      ],
+      "sensitivity": "L2",
+      "allowed_scenarios": [
+        "hospital_opd"
+      ],
+      "valid_from": "2024-01-01",
+      "valid_to": null,
+      "source": "synthetic",
+      "confidence": 1.0,
+      "consent_scope": "speak_after_confirm",
+      "last_used": null
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.env.*
+!.env.example
+backend/data/runtime/
+*.db
+*.db-wal
+*.db-shm
+template_debug.json
+prediction_debug.txt

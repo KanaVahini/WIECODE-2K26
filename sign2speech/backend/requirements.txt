@@ -1,0 +1,10 @@
+Library	       Purpose
+chromadb	Vector database
+sentence-transformers	Multilingual embeddings
+rank-bm25	Keyword-based retrieval
+numpy	Similarity and ranking calculations
+pyyaml	Scenario scripts and policy rules
+pydantic	Data validation
+fastapi	Backend APIs
+pytest	Automated testing
+sqlite3	Structured database — built into Python

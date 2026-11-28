@@ -1,0 +1,260 @@
+[
+  {
+    "id": "ctx_hospital_opd_1",
+    "user_id": "usr_demo_001",
+    "scenario": "hospital_opd",
+    "partner_role": "doctor",
+    "status": "upcoming",
+    "purpose": "a consultation",
+    "filled_slots": {
+      "complaint": "fever",
+      "duration": "three days",
+      "purpose": "a consultation"
+    },
+    "prepared_messages": [
+      {
+        "text": "I have had a fever for three days.",
+        "language": "en",
+        "confirmed": true,
+        "one_button": true
+      }
+    ],
+    "synthetic": true
+  },
+  {
+    "id": "ctx_hospital_opd_2",
+    "user_id": "usr_demo_001",
+    "scenario": "hospital_opd",
+    "partner_role": "doctor",
+    "status": "upcoming",
+    "purpose": "a consultation",
+    "filled_slots": {
+      "complaint": "fever",
+      "duration": "three days",
+      "purpose": "a consultation"
+    },
+    "prepared_messages": [
+      {
+        "text": "I have had a fever for three days.",
+        "language": "en",
+        "confirmed": true,
+        "one_button": true
+      }
+    ],
+    "synthetic": true
+  },
+  {
+    "id": "ctx_pharmacy_1",
+    "user_id": "usr_demo_001",
+    "scenario": "pharmacy",
+    "partner_role": "pharmacist",
+    "status": "upcoming",
+    "purpose": "a prescription refill",
+    "filled_slots": {
+      "purpose": "a prescription refill"
+    },
+    "prepared_messages": [
+      {
+        "text": "I need a prescription refill.",
+        "language": "en",
+        "confirmed": true,
+        "one_button": true
+      }
+    ],
+    "synthetic": true
+  },
+  {
+    "id": "ctx_pharmacy_2",
+    "user_id": "usr_demo_001",
+    "scenario": "pharmacy",
+    "partner_role": "pharmacist",
+    "status": "upcoming",
+    "purpose": "a prescription refill",
+    "filled_slots": {
+      "purpose": "a prescription refill"
+    },
+    "prepared_messages": [
+      {
+        "text": "I need a prescription refill.",
+        "language": "en",
+        "confirmed": true,
+        "one_button": true
+      }
+    ],
+    "synthetic": true
+  },
+  {
+    "id": "ctx_bank_1",
+    "user_id": "usr_demo_001",
+    "scenario": "bank",
+    "partner_role": "bank_staff",
+    "status": "upcoming",
+    "purpose": "a passbook update",
+    "filled_slots": {
+      "purpose": "a passbook update"
+    },
+    "prepared_messages": [
+      {
+        "text": "I need to update my passbook.",
+        "language": "en",
+        "confirmed": true,
+        "one_button": true
+      }
+    ],
+    "synthetic": true
+  },
+  {
+    "id": "ctx_bank_2",
+    "user_id": "usr_demo_001",
+    "scenario": "bank",
+    "partner_role": "bank_staff",
+    "status": "upcoming",
+    "purpose": "a passbook update",
+    "filled_slots": {
+      "purpose": "a passbook update"
+    },
+    "prepared_messages": [
+      {
+        "text": "I need to update my passbook.",
+        "language": "en",
+        "confirmed": true,
+        "one_button": true
+      }
+    ],
+    "synthetic": true
+  },
+  {
+    "id": "ctx_police_1",
+    "user_id": "usr_demo_001",
+    "scenario": "police",
+    "partner_role": "police_officer",
+    "status": "upcoming",
+    "purpose": "to report a missing bag",
+    "filled_slots": {
+      "purpose": "to report a missing bag",
+      "incident": "My bag is missing",
+      "location": "the bus station"
+    },
+    "prepared_messages": [
+      {
+        "text": "I would like to report my missing bag.",
+        "language": "en",
+        "confirmed": true,
+        "one_button": true
+      }
+    ],
+    "synthetic": true
+  },
+  {
+    "id": "ctx_police_2",
+    "user_id": "usr_demo_001",
+    "scenario": "police",
+    "partner_role": "police_officer",
+    "status": "upcoming",
+    "purpose": "to report a missing bag",
+    "filled_slots": {
+      "purpose": "to report a missing bag",
+      "incident": "My bag is missing",
+      "location": "the bus station"
+    },
+    "prepared_messages": [
+      {
+        "text": "I would like to report my missing bag.",
+        "language": "en",
+        "confirmed": true,
+        "one_button": true
+      }
+    ],
+    "synthetic": true
+  },
+  {
+    "id": "ctx_transport_1",
+    "user_id": "usr_demo_001",
+    "scenario": "transport",
+    "partner_role": "ticket_staff",
+    "status": "upcoming",
+    "purpose": "a bus ticket",
+    "filled_slots": {
+      "purpose": "a bus ticket",
+      "destination": "Bengaluru",
+      "quantity": "one",
+      "seat": "a window seat"
+    },
+    "prepared_messages": [
+      {
+        "text": "I need a ticket to Bengaluru.",
+        "language": "en",
+        "confirmed": true,
+        "one_button": true
+      }
+    ],
+    "synthetic": true
+  },
+  {
+    "id": "ctx_transport_2",
+    "user_id": "usr_demo_001",
+    "scenario": "transport",
+    "partner_role": "ticket_staff",
+    "status": "upcoming",
+    "purpose": "a bus ticket",
+    "filled_slots": {
+      "purpose": "a bus ticket",
+      "destination": "Bengaluru",
+      "quantity": "one",
+      "seat": "a window seat"
+    },
+    "prepared_messages": [
+      {
+        "text": "I need a ticket to Bengaluru.",
+        "language": "en",
+        "confirmed": true,
+        "one_button": true
+      }
+    ],
+    "synthetic": true
+  },
+  {
+    "id": "ctx_shop_1",
+    "user_id": "usr_demo_001",
+    "scenario": "shop",
+    "partner_role": "shopkeeper",
+    "status": "upcoming",
+    "purpose": "groceries",
+    "filled_slots": {
+      "purpose": "groceries",
+      "product": "rice",
+      "quantity": "one kilogram"
+    },
+    "prepared_messages": [
+      {
+        "text": "I am looking for rice.",
+        "language": "en",
+        "confirmed": true,
+        "one_button": true
+      }
+    ],
+    "synthetic": true
+  },
+  {
+    "id": "ctx_shop_2",
+    "user_id": "usr_demo_001",
+    "scenario": "shop",
+    "partner_role": "shopkeeper",
+    "status": "upcoming",
+    "purpose": "groceries",
+    "filled_slots": {
+      "purpose": "groceries",
+      "product": "rice",
+      "quantity": "one kilogram"
+    },
+    "prepared_messages": [
+      {
+        "text": "I am looking for rice.",
+        "language": "en",
+        "confirmed": true,
+        "one_button": true
+      }
+    ],
+    "synthetic": true
+  }
+]
