@@ -1,0 +1,18 @@
+{
+"app.tagline":"आपके हाथ, उनके कान।",
+"nav.live":"लाइव","nav.contexts":"पहले से तैयारी","nav.profile":"मेरी जानकारी","nav.people":"लोग और आवाज़","nav.history":"इतिहास","nav.review":"समीक्षा","nav.settings":"सेटिंग्स","nav.debug":"डीबग",
+"live.theySaid":"उन्होंने कहा","live.youSay":"आप कह सकते हैं","live.waiting":"सुन रहा हूँ… बोलें, या नीचे सवाल लिखें","live.typeQuestion":"जाँचने के लिए सवाल लिखें","live.ask":"पूछें","live.sos":"आपातकाल","live.nothingSpoken":"आपके टैप करने तक कुछ नहीं बोला जाएगा।","live.emergencyOn":"आपातकालीन संदेश भेजा गया",
+"card.accept":"यह बोलें","card.confirm":"पुष्टि करें और बोलें","card.edit":"बदलें","card.ignore":"छोड़ें","card.notRelevant":"प्रासंगिक नहीं","card.signMyself":"मैं खुद साइन करूँगा","card.sensitive":"संवेदनशील · बोलने के लिए टैप करें","card.explore":"एक और विकल्प",
+"sign.title":"आपके हाथ","sign.start":"कैमरा शुरू करें","sign.stop":"रोकें","sign.speak":"बोलें","sign.clear":"मिटाएँ","sign.hint":"अक्षर साइन करें, शब्द बनाएँ…",
+"dev.online":"डिवाइस ऑनलाइन","dev.offline":"डिवाइस ऑफ़लाइन","dev.camera":"कैमरा","dev.mic":"माइक",
+"sound.enable":"आवाज़ चालू करें","sound.on":"आवाज़ चालू",
+"ctx.title":"पहले से तैयारी","ctx.new":"नई तैयारी","ctx.active":"अभी चालू","ctx.upcoming":"आगामी","ctx.past":"पिछले","ctx.activate":"चालू करें","ctx.end":"समाप्त करें","ctx.scenario":"आप कहाँ जा रहे हैं?","ctx.purpose":"आने का उद्देश्य","ctx.place":"स्थान","ctx.partner":"आप किससे बात करेंगे?","ctx.prepared":"एक-बटन संदेश","ctx.generate":"मेरे लिए बनाएँ","ctx.facts":"यहाँ बोलने योग्य संवेदनशील जानकारी","ctx.speakPrepared":"मेरा संदेश बोलें",
+"profile.title":"मेरी जानकारी","profile.add":"जानकारी जोड़ें","profile.stillTrue":"क्या अब भी सही है?","profile.allowedIn":"इनमें अनुमत","profile.label":"क्या","profile.value":"मान",
+"people.title":"लोग और आवाज़","people.contacts":"संपर्क","people.persona":"मैं कैसे बोलता हूँ","people.addContact":"संपर्क जोड़ें",
+"history.title":"इतिहास","history.accept":"स्वीकार दर","history.edit":"बदलाव दर","history.saved":"बचे साइन","history.top3":"टॉप-3 हिट",
+"review.title":"मैंने क्या सीखा","review.approve":"मंज़ूर करें","review.reject":"अस्वीकार करें","review.empty":"अभी समीक्षा के लिए कुछ नहीं।",
+"settings.title":"सेटिंग्स","settings.device":"पहनने योग्य डिवाइस","settings.voice":"आवाज़","settings.privacy":"गोपनीयता और सहमति","settings.export":"मेरा डेटा निर्यात करें","settings.delete":"मेरा सारा डेटा हटाएँ","settings.espIp":"डिवाइस का IP पता",
+"debug.title":"अंदर की बात",
+"onb.title":"आइए शुरू करें","onb.next":"आगे","onb.back":"पीछे","onb.finish":"पूरा करें",
+"common.save":"सहेजें","common.cancel":"रद्द करें","common.loading":"लोड हो रहा है…","common.empty":"अभी यहाँ कुछ नहीं।","common.remove":"हटाएँ"
+}

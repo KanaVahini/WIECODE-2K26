@@ -1,0 +1,42 @@
+/* Sign2Speech — "hand meets voice".
+   Teal = the hearing world's voice (left). Saffron = the user's hands (right). Navy ink holds them together. */
+:root {
+  --bg: #eaf1f4;
+  --bg-2: #dde8ed;
+  --surface: #ffffff;
+  --ink: #12304a;
+  --ink-2: #51677a;
+  --line: #c3d3dc;
+  --voice: #0f7f8a;
+  --voice-soft: #d3eceb;
+  --voice-ink: #08515a;
+  --hand: #e0791f;
+  --hand-soft: #fde5cc;
+  --hand-ink: #7a3c05;
+  --alert: #c23a2b;
+  --ok: #2c8a57;
+  --r-lg: 22px;
+  --r-md: 14px;
+  --r-sm: 8px;
+  --display: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif;
+  --body: 'Atkinson Hyperlegible', 'Segoe UI', system-ui, sans-serif;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b1a2a;
+    --bg-2: #10263a;
+    --surface: #132d44;
+    --ink: #eaf3f8;
+    --ink-2: #9db4c4;
+    --line: #25455f;
+    --voice: #45c4cd;
+    --voice-soft: #123e47;
+    --voice-ink: #9fe6ea;
+    --hand: #f5a45a;
+    --hand-soft: #43290f;
+    --hand-ink: #ffd6a8;
+    --alert: #ff7a68;
+    --ok: #5fcf90;
+  }
+}
